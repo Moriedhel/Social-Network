@@ -1,6 +1,6 @@
 # Social Network
 
-A Facebook-like social network built with hybrid microservices architecture, featuring real-time communication, groups, events, and notifications.
+A Facebook-like social network built with Modular Monolith architecture, featuring real-time communication, groups, events, and notifications.
 
 ## Features
 
@@ -20,7 +20,7 @@ A Facebook-like social network built with hybrid microservices architecture, fea
 - WebSocket for real-time features
 
 **Backend:**
-- Go microservices (Auth, Users, Posts, Groups, Chat, Notifications)
+- Go services (Auth, Users, Posts, Groups, Chat, Notifications)
 - SQLite database
 - Gorilla WebSocket
 - Docker containerization
