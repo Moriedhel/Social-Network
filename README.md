@@ -1,6 +1,6 @@
 # Social Network
 
-A Facebook-like social network built with Modular Monolith architecture, featuring real-time communication, groups, events, and notifications.
+A Facebook-like social network built with hybrid microservices  architecture, featuring real-time communication, groups, events, and notifications.
 
 ## Features
 
